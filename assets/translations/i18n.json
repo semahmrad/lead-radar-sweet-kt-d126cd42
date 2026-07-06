@@ -1,0 +1,465 @@
+{
+  "defaultLanguage": "fr",
+  "languages": [
+    "fr",
+    "en",
+    "ar"
+  ],
+  "seo": {
+    "title": "Sweet KT Paris - Restaurant Paris 5ème | Latin Quarter",
+    "description": "Discover Sweet KT at 42 Rue de la Montagne Sainte-Geneviève, Paris 75005. Enjoy dine-in and takeaway options in a warm atmosphere in the 5th arrondissement.",
+    "keywords": [
+      "Sweet KT",
+      "Restaurant Paris 5",
+      "Quartier Latin",
+      "Restaurant Panthéon",
+      "Takeaway Paris 5"
+    ]
+  },
+  "content": {
+    "fr": {
+      "metaTitle": "Sweet KT Paris - Restaurant Paris 5ème | Latin Quarter",
+      "metaDescription": "Discover Sweet KT at 42 Rue de la Montagne Sainte-Geneviève, Paris 75005. Enjoy dine-in and takeaway options in a warm atmosphere in the 5th arrondissement.",
+      "nav": {
+        "about": "A propos",
+        "services": "Services",
+        "gallery": "Galerie",
+        "reviews": "Avis",
+        "contact": "Contact"
+      },
+      "hero": {
+        "eyebrow": "Restaurant Paris 5",
+        "title": "Sweet KT Paris",
+        "subtitle": "Une expérience culinaire unique au cœur du 5ème arrondissement",
+        "description": "Découvrez une cuisine généreuse et passionnée dans une ambiance chaleureuse. Savourez nos spécialités sur place ou à emporter au cœur du quartier latin.",
+        "primaryCta": "Contacter sur WhatsApp",
+        "secondaryCta": "Voir les services"
+      },
+      "about": {
+        "eyebrow": "A propos",
+        "title": "Notre Histoire",
+        "body": "Idéalement situé au 42 Rue de la Montagne Sainte-Geneviève, Sweet KT vous invite à partager un moment de convivialité unique. Nous mettons un point d'honneur à vous offrir un service attentionné et des saveurs authentiques au quotidien."
+      },
+      "services": {
+        "eyebrow": "Services",
+        "title": "Nos Services",
+        "intro": "Pour mieux vous satisfaire, nous adaptons nos prestations à toutes vos envies gourmandes.",
+        "items": [
+          {
+            "title": "Service sur place",
+            "description": "Profitez d'un accueil chaleureux et d'un cadre unique pour vos déjeuners et dîners."
+          },
+          {
+            "title": "Vente à emporter",
+            "description": "Emportez vos plats favoris et savourez la qualité Sweet KT où que vous soyez."
+          },
+          {
+            "title": "Réservations locales",
+            "description": "Planifiez votre venue en toute simplicité pour vous garantir la meilleure table."
+          },
+          {
+            "title": "Commandes pour groupes",
+            "description": "Des formules adaptées pour vos événements, réunions ou repas de famille."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "Points forts",
+        "title": "Pourquoi nous choisir",
+        "items": [
+          {
+            "title": "Quartier Historique",
+            "description": "Une adresse d'exception située à deux pas du Panthéon à Paris."
+          },
+          {
+            "title": "Contact Direct",
+            "description": "Une équipe à votre écoute par téléphone ou WhatsApp pour vos demandes."
+          },
+          {
+            "title": "Accueil Chaleureux",
+            "description": "Une ambiance conviviale pensée pour votre plus grand confort."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "Galerie",
+        "title": "Notre Univers",
+        "intro": "Découvrez en images l'atmosphère de notre établissement et un aperçu de nos créations.",
+        "captions": [
+          "Notre salle accueillante",
+          "Plats fraîchement préparés",
+          "Ambiance conviviale du quartier",
+          "Sélection gourmande maison"
+        ]
+      },
+      "reviews": {
+        "eyebrow": "Reputation",
+        "title": "Avis Clients",
+        "summary": "Découvrez les retours et l'expérience de nos clients au sein de notre restaurant."
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "title": "Nous Contacter",
+        "intro": "Une question ou une demande spécifique ? N'hésitez pas à nous joindre directement."
+      },
+      "form": {
+        "title": "Envoyer un message",
+        "intro": "Remplissez ce formulaire pour planifier votre événement ou poser vos questions."
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Questions Fréquentes",
+        "items": [
+          {
+            "question": "Où se trouve le restaurant ?",
+            "answer": "Nous sommes situés au 42 Rue de la Montagne Sainte-Geneviève, 75005 Paris, dans le 5ème arrondissement."
+          },
+          {
+            "question": "Proposez-vous des plats à emporter ?",
+            "answer": "Oui, notre service de vente à emporter vous permet de déguster nos spécialités chez vous ou au bureau."
+          },
+          {
+            "question": "Comment réserver une table pour un groupe ?",
+            "answer": "Vous pouvez nous contacter directement par téléphone ou via WhatsApp pour organiser vos réservations de groupe."
+          },
+          {
+            "question": "Quels sont les moyens de contact rapides ?",
+            "answer": "Le téléphone et WhatsApp restent les moyens les plus simples et directs pour nous joindre en temps réel."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "Sweet KT - Une table chaleureuse au cœur de Paris 5"
+      },
+      "ui": {
+        "navAbout": "A propos",
+        "navServices": "Services",
+        "navGallery": "Galerie",
+        "navReviews": "Avis",
+        "navContact": "Contact",
+        "languageLabel": "Langue",
+        "addressLabel": "Adresse",
+        "phoneLabel": "Telephone",
+        "emailLabel": "Email",
+        "hoursLabel": "Horaires",
+        "ratingLabel": "Note",
+        "openMap": "Ouvrir la carte",
+        "whatsAppLabel": "WhatsApp",
+        "formNameLabel": "Nom",
+        "formPhoneLabel": "Telephone",
+        "formMessageLabel": "Message",
+        "formSubmitLabel": "Envoyer sur WhatsApp",
+        "formNamePlaceholder": "Votre nom",
+        "formPhonePlaceholder": "Votre numero",
+        "formMessagePlaceholder": "Bonjour, je souhaite obtenir plus d informations sur vos services.",
+        "noHours": "Horaires communiques sur demande",
+        "galleryBadge": "Photos",
+        "featureBadge": "Atouts",
+        "reviewBadge": "Confiance",
+        "contactBadge": "Disponible",
+        "faqBadge": "Questions",
+        "viewOnMaps": "Voir sur Google Maps",
+        "viewReviews": "Voir les avis Google",
+        "writeReview": "Laisser un avis",
+        "callNow": "Appeler maintenant",
+        "sendOnWhatsapp": "Demarrer sur WhatsApp"
+      }
+    },
+    "en": {
+      "metaTitle": "Sweet KT Paris - Restaurant Paris 5ème | Latin Quarter",
+      "metaDescription": "Discover Sweet KT at 42 Rue de la Montagne Sainte-Geneviève, Paris 75005. Enjoy dine-in and takeaway options in a warm atmosphere in the 5th arrondissement.",
+      "nav": {
+        "about": "About",
+        "services": "Services",
+        "gallery": "Gallery",
+        "reviews": "Reviews",
+        "contact": "Contact"
+      },
+      "hero": {
+        "eyebrow": "Paris 5th Restaurant",
+        "title": "Sweet KT Paris",
+        "subtitle": "A unique culinary experience in the heart of the 5th arrondissement",
+        "description": "Discover generous and passionate cuisine in a warm atmosphere. Enjoy our specialties dine-in or takeaway in the historic Latin Quarter.",
+        "primaryCta": "Contact on WhatsApp",
+        "secondaryCta": "View services"
+      },
+      "about": {
+        "eyebrow": "About",
+        "title": "Our Story",
+        "body": "Ideally located at 42 Rue de la Montagne Sainte-Geneviève, Sweet KT invites you to share a unique moment of conviviality. We make it a point of honor to offer attentive service and authentic flavors every day."
+      },
+      "services": {
+        "eyebrow": "Services",
+        "title": "Our Services",
+        "intro": "To best satisfy your needs, we adapt our services to all your gourmet desires.",
+        "items": [
+          {
+            "title": "Dine-in Service",
+            "description": "Enjoy a warm welcome and a unique setting for your lunches and dinners."
+          },
+          {
+            "title": "Takeaway",
+            "description": "Take your favorite dishes with you and enjoy Sweet KT quality wherever you are."
+          },
+          {
+            "title": "Local Reservations",
+            "description": "Plan your visit with ease to guarantee your preferred table."
+          },
+          {
+            "title": "Group Orders",
+            "description": "Tailored options for your events, business meetings, or family gatherings."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "Highlights",
+        "title": "Why Choose Us",
+        "items": [
+          {
+            "title": "Historic Location",
+            "description": "An exceptional address located just steps away from the Panthéon in Paris."
+          },
+          {
+            "title": "Direct Contact",
+            "description": "A team at your service via phone or WhatsApp for all your inquiries."
+          },
+          {
+            "title": "Warm Atmosphere",
+            "description": "A cozy and friendly environment designed for your ultimate comfort."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "Gallery",
+        "title": "Our Universe",
+        "intro": "Explore through images the atmosphere of our restaurant and a preview of our creations.",
+        "captions": [
+          "Our welcoming dining room",
+          "Freshly prepared dishes",
+          "Friendly neighborhood vibe",
+          "Homemade gourmet selection"
+        ]
+      },
+      "reviews": {
+        "eyebrow": "Reputation",
+        "title": "Customer Reviews",
+        "summary": "Discover the feedback and experiences shared by our guests at our restaurant."
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "title": "Contact Us",
+        "intro": "Have a question or a specific request? Feel free to reach out to us directly."
+      },
+      "form": {
+        "title": "Send a Message",
+        "intro": "Fill out this form to plan your private event or ask any questions."
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "Where is the restaurant located?",
+            "answer": "We are located at 42 Rue de la Montagne Sainte-Geneviève, 75005 Paris, in the 5th arrondissement."
+          },
+          {
+            "question": "Do you offer takeaway options?",
+            "answer": "Yes, our takeaway service allows you to enjoy our specialties at home or at the office."
+          },
+          {
+            "question": "How can I book a table for a group?",
+            "answer": "You can contact us directly by phone or via WhatsApp to organize your group bookings."
+          },
+          {
+            "question": "What are the fastest ways to reach you?",
+            "answer": "Phone and WhatsApp are the simplest and most direct ways to contact us in real-time."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "Sweet KT - A warm dining experience in the heart of Paris 5"
+      },
+      "ui": {
+        "navAbout": "About",
+        "navServices": "Services",
+        "navGallery": "Gallery",
+        "navReviews": "Reviews",
+        "navContact": "Contact",
+        "languageLabel": "Language",
+        "addressLabel": "Address",
+        "phoneLabel": "Phone",
+        "emailLabel": "Email",
+        "hoursLabel": "Hours",
+        "ratingLabel": "Rating",
+        "openMap": "Open map",
+        "whatsAppLabel": "WhatsApp",
+        "formNameLabel": "Name",
+        "formPhoneLabel": "Phone",
+        "formMessageLabel": "Message",
+        "formSubmitLabel": "Send on WhatsApp",
+        "formNamePlaceholder": "Your name",
+        "formPhonePlaceholder": "Your phone number",
+        "formMessagePlaceholder": "Hello, I would like more information about your services.",
+        "noHours": "Hours available on request",
+        "galleryBadge": "Photos",
+        "featureBadge": "Highlights",
+        "reviewBadge": "Trust",
+        "contactBadge": "Available",
+        "faqBadge": "FAQ",
+        "viewOnMaps": "View on Google Maps",
+        "viewReviews": "Read Google reviews",
+        "writeReview": "Leave a review",
+        "callNow": "Call now",
+        "sendOnWhatsapp": "Start on WhatsApp"
+      }
+    },
+    "ar": {
+      "metaTitle": "Sweet KT Paris - Restaurant Paris 5ème | Latin Quarter",
+      "metaDescription": "Discover Sweet KT at 42 Rue de la Montagne Sainte-Geneviève, Paris 75005. Enjoy dine-in and takeaway options in a warm atmosphere in the 5th arrondissement.",
+      "nav": {
+        "about": "من نحن",
+        "services": "الخدمات",
+        "gallery": "المعرض",
+        "reviews": "التقييم",
+        "contact": "تواصل"
+      },
+      "hero": {
+        "eyebrow": "مطعم في الدائرة الخامسة بباريس",
+        "title": "سويت كي تي باريس",
+        "subtitle": "تجربة طهي فريدة في قلب الدائرة الخامسة",
+        "description": "اكتشف المأكولات الشهية والأطباق الشغوفة في أجواء دافئة. استمتع بتناول وجباتك داخل المطعم أو تذوقها كوجبات جاهزة في الحي اللاتيني.",
+        "primaryCta": "تواصل عبر واتساب",
+        "secondaryCta": "عرض الخدمات"
+      },
+      "about": {
+        "eyebrow": "من نحن",
+        "title": "قصتنا",
+        "body": "بموقعه المثالي في 42 شارع دي لا مونتاني سانت جينيفيف، يدعوكم مطعم سويت كي تي لمشاركة لحظات فريدة من الألفة والترحاب. نحن نحرص دائماً على تقديم خدمة متميزة ونكهات أصيلة يومياً."
+      },
+      "services": {
+        "eyebrow": "الخدمات",
+        "title": "خدماتنا",
+        "intro": "لتلبية كافة تطلعاتكم، نقوم بملائمة خدماتنا لتناسب جميع رغباتكم في تذوق الطعام.",
+        "items": [
+          {
+            "title": "الخدمة داخل المطعم",
+            "description": "استمتع باستقبال حار وأجواء مميزة لوجبات الغداء والعشاء الخاصة بك."
+          },
+          {
+            "title": "الطلبات الخارجية",
+            "description": "خذ أطباقك المفضلة واستمتع بجودة سويت كي تي أينما كنت."
+          },
+          {
+            "title": "الحجوزات المحلية",
+            "description": "خطط لزيارتك بكل سهولة لضمان الحصول على أفضل طاولة."
+          },
+          {
+            "title": "طلبات المجموعات",
+            "description": "قوائم طعام مخصصة ومناسبة لفعالياتكم، اجتماعاتكم أو اللقاءات العائلية."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "نقاط القوة",
+        "title": "لماذا تختارنا",
+        "items": [
+          {
+            "title": "موقع تاريخي",
+            "description": "عنوان استثنائي يقع على بعد خطوات قليلة من مبنى البانثيون في باريس."
+          },
+          {
+            "title": "اتصال مباشر",
+            "description": "فريق عمل في خدمتكم عبر الهاتف أو الواتساب لتلبية جميع استفساراتكم."
+          },
+          {
+            "title": "أجواء دافئة",
+            "description": "بيئة مريحة وودية تم تصميمها من أجل راحتكم التامة."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "المعرض",
+        "title": "عالمنا",
+        "intro": "اكتشف بالصور الأجواء المميزة لمطعمنا ولمحة عن إبداعاتنا في الطهي.",
+        "captions": [
+          "صالة الطعام الترحيبية لدينا",
+          "أطباق طازجة ومحضرة بعناية",
+          "الأجواء الودية للحي",
+          "تشكيلة فاخرة من صنع يدنا"
+        ]
+      },
+      "reviews": {
+        "eyebrow": "السمعة",
+        "title": "آراء العملاء",
+        "summary": "اكتشف تعليقات وتجارب عملائنا الكرام داخل مطعمنا."
+      },
+      "contact": {
+        "eyebrow": "تواصل",
+        "title": "اتصل بنا",
+        "intro": "هل لديك سؤال أو طلب خاص؟ لا تتردد في التواصل معنا مباشرة."
+      },
+      "form": {
+        "title": "أرسل رسالة",
+        "intro": "املأ هذا النموذج للتخطيط لفعاليتك أو لطرح استفساراتك."
+      },
+      "faq": {
+        "eyebrow": "الأسئلة الشائعة",
+        "title": "الأسئلة الشائعة",
+        "items": [
+          {
+            "question": "أين يقع المطعم؟",
+            "answer": "نحن نقع في 42 شارع دي لا مونتاني سانت جينيفيف، 75005 باريس، في الدائرة الخامسة."
+          },
+          {
+            "question": "هل تتوفر لديكم خدمة الوجبات الجاهزة؟",
+            "answer": "نعم، تتيح لك خدمة الطلبات الخارجية الاستمتاع بأطباقنا الخاصة في المنزل أو في المكتب."
+          },
+          {
+            "question": "كيف يمكنني حجز طاولة لمجموعة؟",
+            "answer": "يمكنك الاتصال بنا مباشرة عبر الهاتف أو من خلال الواتساب لتنظيم حجز المجموعات الخاص بك."
+          },
+          {
+            "question": "ما هي أسرع الطرق للتواصل معكم؟",
+            "answer": "يظل الهاتف والواتساب هما الوسيلتان الأبسط والأكثر مباشرة للتواصل معنا في الوقت الفعلي."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "سويت كي تي - تجربة طعام دافئة في قلب باريس 5"
+      },
+      "ui": {
+        "navAbout": "من نحن",
+        "navServices": "الخدمات",
+        "navGallery": "المعرض",
+        "navReviews": "التقييم",
+        "navContact": "تواصل",
+        "languageLabel": "اللغة",
+        "addressLabel": "العنوان",
+        "phoneLabel": "الهاتف",
+        "emailLabel": "البريد",
+        "hoursLabel": "الأوقات",
+        "ratingLabel": "التقييم",
+        "openMap": "فتح الخريطة",
+        "whatsAppLabel": "واتساب",
+        "formNameLabel": "الاسم",
+        "formPhoneLabel": "الهاتف",
+        "formMessageLabel": "الرسالة",
+        "formSubmitLabel": "إرسال عبر واتساب",
+        "formNamePlaceholder": "اسمك",
+        "formPhonePlaceholder": "رقم الهاتف",
+        "formMessagePlaceholder": "مرحباً، أريد معرفة المزيد عن خدماتكم.",
+        "noHours": "ساعات العمل متاحة عند الطلب",
+        "galleryBadge": "صور",
+        "featureBadge": "المزايا",
+        "reviewBadge": "ثقة",
+        "contactBadge": "متاح",
+        "faqBadge": "الأسئلة",
+        "viewOnMaps": "عرض على خرائط Google",
+        "viewReviews": "عرض تقييمات Google",
+        "writeReview": "إضافة تقييم",
+        "callNow": "اتصل الآن",
+        "sendOnWhatsapp": "ابدأ عبر واتساب"
+      }
+    }
+  }
+}
